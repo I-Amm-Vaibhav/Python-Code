@@ -1,4 +1,4 @@
-# For putting comments in a single line
+# For adding comments in a single line
 
 # name = input("What is your name?\n")
 # print("Hello " + name)
